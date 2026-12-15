@@ -41,12 +41,17 @@ I'm currently at **[Cabify](https://cabify.com/)**, shipping features across **R
 - 🧩 **Platform** — Build and maintain the corporate web app and several Elixir microservices connected to the wider Cabify ecosystem
 
 <details>
-<summary><b>Earlier experience</b> — Mimacom · Sopra Steria · Lobo Agencia Digital</summary>
+<summary><b>Earlier experience</b> — Mimacom · Sopra Steria · Lobo Agencia Digital · and more since 2000</summary>
 <br>
 
-- 📈 **Mimacom** *(2021 – 2022)* — Frontend for Openbank (Santander Group): investment and robo-advisor features in React and Redux
+- 📈 **Mimacom** *(2021 – 2023)* — Frontend for Openbank (Santander Group): investment and robo-advisor features in React and Redux
 - 🌍 **Sopra Steria** *(2018 – 2021)* — Full-stack and DevOps consulting for LaLiga, GRDF, ABB and others: Symfony and Django APIs, React apps, Jenkins/GitLab CI and Docker
-- 🎨 **Lobo Agencia Digital** *(2006 – 2018)* — Led client projects end to end, from UX and design to development and LAMP deployments
+- 🎨 **Lobo Agencia Digital** *(2006 – 2018)* — PHP Senior Full-Stack Developer: led client projects end to end, from UX and design to development and LAMP deployments, including custom integrations between clients’ ERPs and the agency CMS
+- 🧑‍🎨 **Individuart** *(2000 – 2015)* — Freelance full-stack developer & designer: 30+ client projects, custom PHP CMSs and OctoberCMS (Laravel), branding and self-managed VPS hosting
+- 🖥️ **Demini**, Valencia *(2005 – 2006)* — Web developer & designer: UI and admin-panel UX for private and public-sector clients
+- 🧱 **Neoinnova**, Málaga *(2003 – 2005)* — Web developer & designer: in-house ASP/PHP CMS and a CSS template system for client websites
+- 🏖️ **Sindox**, Málaga *(2000 – 2003)* — Web developer & designer: websites for the real-estate sector on the Costa del Sol
+- 🌱 **Early roles**, Málaga *(2002)* — Web developer & designer at GCC Networks, trainer in office software and web development at Academia Grupo Alce (Grupo System), and an internship at InnovaMedia
 
 </details>
 
